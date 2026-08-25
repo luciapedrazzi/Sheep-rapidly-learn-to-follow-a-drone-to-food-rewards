@@ -1,0 +1,21 @@
+"date","boutdrone","phase","perc","acc","lag1","lag2"
+"2024-07-02",1,"Drone-feed association",80,NA,100,262
+"2024-07-03",2,"Drone-feed association",75,NA,106,87
+"2024-07-04",3,"Drone-feed association",90,NA,14,94
+"2024-07-05",4,"Guided choice",80,100,29,42
+"2024-07-06",5,"Guided choice",65,50,297,141
+"2024-07-07",6,"Guided choice",70,50,58,16
+"2024-07-08",7,"Guided choice",0,0,NA,NA
+"2024-07-09",8,"Guided choice",90,100,156,63
+"2024-07-10",9,"Guided choice",95,100,51,32
+"2024-07-11",10,"Guided choice",90,100,263,57
+"2024-07-12",11,"Guided choice",90,100,91,134
+"2024-07-13",12,"Active following",80,100,55,9
+"2024-07-13",13,"Active following",80,100,151,9
+"2024-07-14",14,"Active following",80,50,101,25
+"2024-07-14",15,"Active following",80,50,843,25
+"2024-07-15",16,"Active following",0,0,NA,NA
+"2024-07-01",NA,"Drone-feed association",0,NA,NA,NA
+"2024-07-17",NA,"Active following",0,0,NA,NA
+"2024-07-19",NA,"Pen-based assessment",0,NA,NA,NA
+"2024-07-22",NA,"Pen-based assessment",0,NA,NA,NA
